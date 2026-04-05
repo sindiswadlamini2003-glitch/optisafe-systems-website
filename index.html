@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Optisafe Systems</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', Arial, sans-serif;
+            background-color: #0a1a2f;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(90deg, #081426, #0d223d);
+            padding: 25px;
+            text-align: center;
+            border-bottom: 1px solid #1f3a5f;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 16px;
+            background: linear-gradient(90deg, #c0c0c0, #e0e0e0, #a9a9a9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav {
+            text-align: center;
+            padding: 12px;
+            background-color: #0d223d;
+            border-bottom: 1px solid #1f3a5f;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00bfff;
+        }
+
+        section {
+            padding: 50px 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            border-left: 4px solid #00bfff;
+            padding-left: 10px;
+        }
+
+        .products {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .product {
+            background: linear-gradient(145deg, #132b4d, #0f243f);
+            padding: 20px;
+            border-radius: 12px;
+            width: 260px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .product h3 {
+            margin: 10px 0 5px;
+        }
+
+        .price {
+            color: #00bfff;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        button {
+            background-color: #00bfff;
+            border: none;
+            padding: 10px;
+            color: black;
+            cursor: pointer;
+            border-radius: 6px;
+            margin-top: 10px;
+            width: 100%;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #009acd;
+        }
+
+        footer {
+            background-color: #081426;
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #1f3a5f;
+        }
+
+        /* Our Story hidden container */
+        #ourStoryContent {
+            display: none;
+            background-color: #132b4d;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 20px;
+            line-height: 1.6;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        .show-button {
+            background-color: #081426;
+            color: #00bfff;
+            border: 2px solid #00bfff;
+            font-weight: 500;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .show-button:hover {
+            background-color: #00bfff;
+            color: black;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Optisafe Systems</h1>
+    <p>Smarter Tools, for Safe Roads</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>What is Optisafe?</h2>
+    <p>
+        Optisafe is a road safety brand that provides smart driving essentials designed to protect you on the roads.
+        We offer high-quality dashcams, electric tyre inflators, and other smart car accessories to ensure you stay safe, prepared, and in control.
+    </p>
+
+    <!-- Show Our Story button -->
+    <button class="show-button" onclick="toggleStory()">Our Story</button>
+
+    <!-- Hidden Story Content -->
+    <div id="ourStoryContent">
+        <p>
+            OptiSafe Systems was founded on a shared vision between Luyanda Sindiswa Dlamini and Nhlakanipho Lebengu,
+            whose journey began at a boarding school where both were bursary recipients. Although in different grades,
+            a natural connection formed through shared curiosity, ambition, and a deep interest in entrepreneurship.
+        </p>
+        <p>
+            What started as conversations rooted in ideas and possibility gradually evolved into something more purposeful.
+            During their university years, these discussions became increasingly focused on real-world challenges; particularly road safety.
+            Recognising the growing risks faced by everyday drivers, they began exploring how technology could be used to promote accountability,
+            improve driving behaviour, and ultimately save lives.
+        </p>
+        <p>
+            Rather than accepting unsafe roads as inevitable, they saw an opportunity to innovate. Their shared background instilled not only determination
+            but also a strong sense of empathy and responsibility toward their communities. This perspective became the driving force behind OptiSafe Systems.
+        </p>
+        <p>
+            Today, OptiSafe Systems exists to provide smart, accessible, and practical road safety solutions. The mission is simple yet powerful:
+            to use technology to make driving safer, more efficient, and more accountable; helping people save time, money, and most importantly, lives.
+        </p>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://via.placeholder.com/250" alt="Dashcam">
+            <h3>Dashcam</h3>
+            <p>High-quality recording for enhanced road safety and evidence.</p>
+            <p class="price">R1 250</p>
+            <button onclick="order('Dashcam')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://via.placeholder.com/250" alt="Tyre Inflator">
+            <h3>Electric Tyre Inflator</h3>
+            <p>Compact, efficient, and reliable inflation whenever you need it.</p>
+            <p class="price">R980</p>
+            <button onclick="order('Tyre Inflator')">Order Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 +27 82 416 4222</p>
+    <p>📞 +27 66 297 0186</p>
+
+    <h3>Working Hours</h3>
+    <p>Monday - Saturday: 08h00 - 17h00</p>
+</section>
+
+<footer>
+    <p>© 2026 Optisafe Systems</p>
+</footer>
+
+<script>
+    // Order alert
+    function order(product) {
+        alert("Thank you for choosing Optisafe.\n\nProduct: " + product + "\n\nWe will contact you shortly.");
+    }
+
+    // Toggle Our Story visibility
+    function toggleStory() {
+        const story = document.getElementById('ourStoryContent');
+        if (story.style.display === 'none' || story.style.display === '') {
+            story.style.display = 'block';
+        } else {
+            story.style.display = 'none';
+        }
+    }
+</script>
+
+</body>
+</html>
